@@ -1,0 +1,30 @@
+{
+  "name": "remote1",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "apps/remote1",
+  "projectType": "application",
+  "tags": ["scope:remote", "type:app"],
+  "targets": {
+    "dev": {
+      "command": "next dev --port 3001",
+      "options": {
+        "cwd": "apps/remote1"
+      }
+    },
+    "build": {
+      "command": "next build",
+      "options": {
+        "cwd": "apps/remote1"
+      }
+    },
+    "start": {
+      "command": "next start --port 3001",
+      "options": {
+        "cwd": "apps/remote1"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    }
+  }
+}
